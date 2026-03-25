@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni Çok Seviyorum</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --secondary-color: #fff0f3;
+            --text-color: #4a4a4a;
+        }
+
+            body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Başlık Bölümü */
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('cagder 10.jpeg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        /* Sayaç Bölümü */
+        .counter-section {
+            background: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        #days-count {
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            display: block;
+        }
+
+        .counter-label {
+            font-size: 1.2rem;
+            color: #888;
+        }
+
+        /* Fotoğraf ve Video Galerisi */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .moment {
+            display: flex;
+            flex-direction: column;
+            background: white;
+            margin-bottom: 40px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        @media (min-width: 768px) {
+            .moment { flex-direction: row; align-items: center; }
+            .moment:nth-child(even) { flex-direction: row-reverse; }
+            .moment img, .moment video { width: 50%; }
+            .moment-text { width: 50%; padding: 40px; }
+        }
+
+        .moment img, .moment video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .moment-text {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .moment-text h3 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+
+        /* Mektup Bölümü */
+        .final-letter {
+            background: white;
+            padding: 60px 30px;
+            border-radius: 15px;
+            margin-bottom: 60px;
+            text-align: center;
+            border: 2px dashed var(--primary-color);
+        }
+
+        .final-letter h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Kalp Animasyonu */
+        .heart {
+            color: var(--primary-color);
+            font-size: 2rem;
+            animation: beat .25s infinite alternate;
+            display: inline-block;
+        }
+
+        @keyframes beat {
+            to { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+
+    <header> 
+        <h1>İyi ki Doğdun Hayatımın Anlamı</h1>
+        <p>Senin Yanında Olmak En güzel şey hep benim ol hayatım...</p>
+    </header>
+
+    <section class="counter-section">
+        <span id="days-count">0</span>
+        <span class="counter-label">Gündür birbirimize aidiz</span>
+    </section>
+
+    <div class="container">
+        
+       <div class="container">
+    
+    <div class="moment">
+        <img src="cagder1.jpeg" alt="...">
+        <div class="moment-text">
+            <h3>İlk Gün</h3>
+            <p>İstanbul Galata ve Sen Daha güzel bir birliktelik yok biz hariç..</p>
+        </div>
+    </div>
+    
+    <div class="moment">
+        <img src="cagder 8.jpeg" alt="...">  <-- 
+        <div class="moment-text">
+            <h3>Unutulmaz Bir An</h3> 
+            <p>Bu fotoğrafı nasıl unutabilirim ki</p> <
+        </div>
+    </div>
+    
+    </div>
+
+        <div class="moment">
+            <video controls>
+                <source src="cagder 11.mp4" type="video/mp4">
+                            </video>
+            <div class="moment-text">
+                <h3>Gelecek planları hazır bile</h3>
+                <p>İleride Çocuklarımıza izleteceğimiz o video.</p>
+            </div>
+        </div>
+
+        <div class="final-letter">
+            <h2>Sana Olan Sevgim..</h2>
+            <p>
+                Hayatımın Anlamına, <br><br>
+                10 Temmuz 2025'ten bu yana hayatıma kattığın renkler için ne kadar teşekkür etsem az. 
+                Senin kadar iyi kendimi ifade edebiliyor muyum bilmiyorum fakat seni her şeyden çok seviyorum
+                bitanem sen yanımda olduğun sürece ben varım hep birlikte olalım. ... <br><br>
+                Seninle birlikteyken kendimi dünyanın en şanslı insanı hissediyorum.Benim yanımda olduğun sürece 
+                her şeyi birlikte başarabilirz hayatımın anlamı iyi ki varsın İyi ki Doğdun İyi ki Benimsin<br><br>
+                <strong>Seni her şeyden çok seviyorum!</strong>
+            </p>
+            <div class="heart">❤️</div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 - Senin İçin Hazırlandı
+    </footer>
+
+    <script>
+        function updateCounter() {
+            // Başlangıç tarihi: 10 Temmuz 2025
+            const startDate = new Date('2025-07-10');
+            const today = new Date();
+            
+            // Milisaniye farkını güne çeviriyoruz
+            const diffTime = Math.abs(today - startDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+            
+            document.getElementById('days-count').innerText = diffDays;
+        }
+
+        // Sayfa yüklendiğinde çalıştır
+        updateCounter();
+    </script>
+</body>
+</html>
